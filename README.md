@@ -1,12 +1,18 @@
 <p align="center">
-  <img width="100%" src="./portada_mark_ancho_timing.webp" alt="Mark - Quispe. Computación Científica, UNMSM."><br>
+  <img width="100%" src="./portada_mark_ancho_timing.webp" alt="Mark Quispe. Computación Científica, UNMSM."><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/separador-proyectos-compacto-dark.svg">
   <img width="100%" src="./cards/separador-proyectos-compacto-light.svg" alt="Proyectos seleccionados">
-</picture><br>
-<sub><a href="https://github.com/mark-quispe/Academic-Search-RAG">Academic Search RAG</a> · <a href="https://github.com/mark-quispe/GESTION-PEDIDOS">Gestión de Pedidos</a> · <a href="https://github.com/Gonriel-Labs/claude-plan-limits">Claude Plan Limits</a> · <a href="https://github.com/Gonriel-Labs/claude-chat-notes">Claude Chat Notes</a></sub><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyectos_ascii_rosa_luminosa_dark.webp"><img width="49%" src="./art/proyectos_ascii_rosa_luminosa_light.webp" alt="Los cuatro proyectos seleccionados, acompañados por la tormenta y la rosa ASCII."></picture>
-<img width="49%" src="./art/rey_ascii_aureola_radiante.webp" alt="Rey esqueleto ASCII lanzando y atrapando el cráneo, con halo dorado animado.">
+</picture>
+</p>
+
+<p>
+<a href="https://github.com/mark-quispe/Academic-Search-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-academic-search-rag-dark.webp"><img width="100%" src="./art/proyecto-academic-search-rag-light.webp" alt="Proyecto destacado, Academic Search RAG: API grupal que responde preguntas sobre las mallas curriculares de la UNMSM y cita el documento oficial y la página de cada respuesta. Python, FastAPI, RAG."></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/Gonriel-Labs/claude-plan-limits"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-plan-limits-dark.webp"><img width="49%" src="./art/proyecto-claude-plan-limits-light.webp" alt="Claude Plan Limits: cuánto del plan has usado, cuándo se reinicia y cuánto costaría la sesión. Claude Code, TypeScript."></picture></a>
+<a href="https://github.com/Gonriel-Labs/claude-chat-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-chat-notes-dark.webp"><img width="49%" src="./art/proyecto-claude-chat-notes-light.webp" alt="Claude Chat Notes: guarda fragmentos de las respuestas de Claude como notas ordenadas por tema. Claude Code, TypeScript."></picture></a>
 </p>
 
 <p>
@@ -24,7 +30,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mark-quispe-gonzales-839200382/">LinkedIn</a> · <a href="https://github.com/mark-quispe?tab=repositories">Repositorios</a>
-  <br>
-  <sub>Pinturas de dominio público: Wright of Derby, Philippe de Champaigne, Carl Spitzweg, Jan Davidsz. de Heem y Piranesi (<a href="./CREDITOS.md">créditos</a>).</sub>
+  <img width="42%" src="./art/rey-ascii.webp" alt="Rey esqueleto en arte ASCII animado, con un halo dorado.">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mark-quispe-gonzales-839200382/">LinkedIn</a> · <a href="https://github.com/mark-quispe?tab=repositories">Todos mis repositorios</a>
 </p>
