@@ -20,21 +20,23 @@ DURACION = 110  # ms por fotograma
 PROYECTOS = [
     {
         "archivo": "academic-search-rag", "ascii": "art/tormenta_ascii.webp", "recorte": (0, 0, 420, 600),
-        "ancho": 830, "alto": 270, "titulo": "Academic Search RAG", "destacado": True,
-        "texto": "API grupal que responde preguntas sobre las mallas curriculares de la UNMSM "
-                 "y cita el documento oficial y la página de donde sale cada respuesta.",
+        "ancho": 830, "alto": 350, "titulo": "Academic Search RAG", "destacado": True,
+        "texto": "API grupal que responde preguntas en lenguaje natural sobre las mallas curriculares "
+                 "de la UNMSM: identifica cursos, ciclos y carreras a partir de planes de estudio, "
+                 "mallas y sumillas de la Facultad de Ciencias Matemáticas, y cita el documento "
+                 "oficial y la página de donde sale cada respuesta.",
         "chips": ["Python", "FastAPI", "RAG"],
     },
     {
         "archivo": "claude-plan-limits", "ascii": "art/girasol_ascii_compacto.webp", "recorte": None,
-        "ancho": 410, "alto": 270, "titulo": "Claude Plan Limits",
-        "texto": "Cuánto del plan has usado, cuándo se reinicia y cuánto costaría la sesión.",
+        "ancho": 410, "alto": 350, "titulo": "Claude Plan Limits",
+        "texto": "Una barra en Claude Code que muestra cuánto llevas del límite de 5 horas y del semanal, cuándo se reinician, los tokens de la sesión y cuánto costaría por API.",
         "chips": ["Claude Code", "TypeScript"],
     },
     {
         "archivo": "claude-chat-notes", "ascii": "art/rosa_ascii.webp", "recorte": None,
-        "ancho": 410, "alto": 270, "titulo": "Claude Chat Notes",
-        "texto": "Guarda fragmentos de las respuestas de Claude como notas ordenadas por tema.",
+        "ancho": 410, "alto": 350, "titulo": "Claude Chat Notes",
+        "texto": "Un panel en Claude Code donde guardas lo que resaltas de las respuestas de Claude; Haiku ordena las notas por tema y proyecto.",
         "chips": ["Claude Code", "TypeScript"],
     },
 ]
@@ -85,7 +87,7 @@ def fondo(p, t, ascii_w):
     y += 14
     f = letra(18 if p.get("destacado") else 16.5)
     alto_linea = 26 if p.get("destacado") else 23
-    for linea in partir(d, p["texto"], f, ancho_texto * S)[:4]:
+    for linea in partir(d, p["texto"], f, ancho_texto * S)[:7]:
         y += alto_linea
         d.text((x * S, y * S), linea, font=f, fill=t["texto"], anchor="ls")
     # Etiquetas y enlace al pie
@@ -99,8 +101,6 @@ def fondo(p, t, ascii_w):
         cx += w + 8
     if p.get("destacado"):
         d.text(((W - 28) * S, base * S), "Ver repositorio ↗", font=letra(14, 400, True), fill=t["oro"], anchor="rs")
-    else:
-        d.text(((W - 24) * S, 40 * S), "↗", font=letra(20), fill=t["oro"], anchor="rs")
     return img
 
 
