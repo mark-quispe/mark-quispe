@@ -7,10 +7,10 @@
 </p>
 
 <p>
-<img align="right" width="34%" src="./art/rey-ascii.webp" alt="Rey esqueleto en arte ASCII animado, con un halo dorado.">
-<a href="https://github.com/mark-quispe/Academic-Search-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-academic-search-rag-dark.webp"><img width="64%" src="./art/proyecto-academic-search-rag-light.webp" alt="Proyecto destacado, Academic Search RAG: API grupal que responde preguntas sobre las mallas curriculares de la UNMSM y cita el documento oficial y la página de cada respuesta. Python, FastAPI, RAG."></picture></a><br>
-<a href="https://github.com/Gonriel-Labs/claude-plan-limits"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-plan-limits-dark.webp"><img width="31.5%" src="./art/proyecto-claude-plan-limits-light.webp" alt="Claude Plan Limits: cuánto del plan has usado, cuándo se reinicia y cuánto costaría la sesión. Claude Code, TypeScript."></picture></a>
-<a href="https://github.com/Gonriel-Labs/claude-chat-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-chat-notes-dark.webp"><img width="31.5%" src="./art/proyecto-claude-chat-notes-light.webp" alt="Claude Chat Notes: guarda fragmentos de las respuestas de Claude como notas ordenadas por tema. Claude Code, TypeScript."></picture></a>
+<img align="right" width="35%" src="./art/rey-ascii.webp" alt="Rey esqueleto en arte ASCII animado, con un halo dorado.">
+<a href="https://github.com/mark-quispe/Academic-Search-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-academic-search-rag-dark.webp"><img width="62%" src="./art/proyecto-academic-search-rag-light.webp" alt="Proyecto destacado, Academic Search RAG: API grupal que responde preguntas sobre las mallas curriculares de la UNMSM y cita el documento oficial y la página de cada respuesta. Python, FastAPI, RAG."></picture></a><br>
+<a href="https://github.com/Gonriel-Labs/claude-plan-limits"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-plan-limits-dark.webp"><img width="30.5%" src="./art/proyecto-claude-plan-limits-light.webp" alt="Claude Plan Limits: cuánto del plan has usado, cuándo se reinicia y cuánto costaría la sesión. Claude Code, TypeScript."></picture></a>
+<a href="https://github.com/Gonriel-Labs/claude-chat-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proyecto-claude-chat-notes-dark.webp"><img width="30.5%" src="./art/proyecto-claude-chat-notes-light.webp" alt="Claude Chat Notes: guarda fragmentos de las respuestas de Claude como notas ordenadas por tema. Claude Code, TypeScript."></picture></a>
 </p>
 <br clear="all">
 
