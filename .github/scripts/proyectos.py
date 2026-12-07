@@ -124,10 +124,10 @@ def generar(p, tema):
         fr = fr.resize((int(fr.width * escala), int(fr.height * escala)), Image.LANCZOS)
         img = base.copy()
         img.alpha_composite(fr, ((16 + 4) * S + ((ascii_w - 8) * S - fr.width) // 2, 20 * S))
-        frames.append(img)
+        frames.append(img.resize((img.width * 5 // 8, img.height * 5 // 8), Image.LANCZOS))  # más liviano
     salida = Path(f"art/proyecto-{p['archivo']}-{tema}.webp")
     frames[0].save(salida, save_all=True, append_images=frames[1:], duration=DURACION, loop=0,
-                   quality=82, method=6)
+                   quality=80, method=4)
     return salida
 
 
